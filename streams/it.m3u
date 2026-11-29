@@ -1,5 +1,4 @@
-Written 368 entries: streams/it.m3u
-.io/us/guide.xml.gz"
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (576p) [Geo-blocked] tvg-logo="https://i.imgur.com/placeholder.png"
@@ -234,6 +233,8 @@ https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_outp
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="HorseTV.it@SD",Horse TV (576p) tvg-logo="https://i.imgur.com/placeholder.png"
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it@SD",Horse TV (576p) tvg-logo="https://i.imgur.com/placeholder.png"
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="IcaroTV.it@SD",Icaro TV (720p) [Not 24/7] tvg-logo="https://i.imgur.com/placeholder.png"
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 #EXTINF:-1 tvg-id="InterTV.it@SD",Inter TV (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
@@ -332,6 +333,8 @@ http://team-tv.co:81/milan/index.m3u8
 https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD",Nautical Channel (576p) tvg-logo="https://i.imgur.com/placeholder.png"
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD",Nautical Channel (576p) tvg-logo="https://i.imgur.com/placeholder.png"
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD",Nick Jr. tvg-logo="https://i.imgur.com/placeholder.png"
 https://streamer-jv9.pages.dev/italy/nickjr.m3u
 #EXTINF:-1 tvg-id="NickJr.it@SD",Nick Jr. (720p) tvg-logo="https://i.imgur.com/placeholder.png"

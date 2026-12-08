@@ -1,5 +1,4 @@
-Written 369 entries: streams/it.m3u
-.io/us/guide.xml.gz"
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (576p) [Geo-blocked] tvg-logo="https://i.imgur.com/placeholder.png"
@@ -421,7 +420,7 @@ https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD",Radio Taormina Sicilia (720p) [Not 24/7] tvg-logo="https://i.imgur.com/placeholder.png"
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD",Radio TV Serie A tvg-logo="https://i.imgur.com/placeholder.png"
-https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index.m3u8
+https://tinyurl.com/RadioTVSerieA
 #EXTINF:-1 tvg-id="RadioZeta.it@SD",Radio Zeta TV (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RadioZeta.it@SD",Radio Zeta TV (1080p) tvg-logo="https://i.imgur.com/placeholder.png"

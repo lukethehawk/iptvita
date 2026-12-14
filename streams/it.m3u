@@ -1,5 +1,4 @@
-Written 369 entries: streams/it.m3u
-.io/us/guide.xml.gz"
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (576p) [Geo-blocked] tvg-logo="https://i.imgur.com/placeholder.png"
@@ -24,6 +23,8 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiYoyo.it@SD",Rai Yoyo tvg-logo="https://i.imgur.com/placeholder.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD",Rai Yoyo (720p) tvg-logo="https://i.imgur.com/placeholder.png"
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it@SD",Rai Gulp (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 http://5.180.164.197:8080/RAIGULP/index.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it@SD",Rai Gulp (576p) tvg-logo="https://i.imgur.com/placeholder.png"

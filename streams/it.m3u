@@ -1,5 +1,5 @@
-Written 378 entries: streams/it.m3u
-D",Rai 1 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
+#EXTM3U
+#EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 http://team-tv.co:81/rai1/index.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD",Rai 1 (576p) [Geo-blocked] tvg-logo="https://i.imgur.com/placeholder.png"
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803
@@ -7,6 +7,8 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803
 https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803
 #EXTINF:-1 tvg-id="Rai1.it@HD",Rai 1 HD (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@HD",Rai 1 HD (1080p) [Geo-blocked] tvg-logo="https://i.imgur.com/placeholder.png"
+http://stream.smashmalta.com:25461/smash/public/50
 #EXTINF:-1 tvg-id="Rai2.it@SD",Rai 2 (1080p) tvg-logo="https://i.imgur.com/placeholder.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="Rai2.it@HD",Rai 2 HD (720p) tvg-logo="https://i.imgur.com/placeholder.png"
